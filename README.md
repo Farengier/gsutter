@@ -1,0 +1,2 @@
+# gsutter
+Graceful shutdown manager
